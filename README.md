@@ -8,6 +8,7 @@ Java implementations with requirements, responsibilities, diagrams, complete exe
 | 02. Parking Lot | [Open revision package](02-parking-lot/README.md) |
 | 03. Snake and Ladder | [Open revision package](03-snake-and-ladder/README.md) |
 | 05. Elevator System | [Open revision package](05-elevator-system/README.md) |
+| GoF design patterns | [Open Java examples and interview guide](design-patterns/README.md) |
 
 Requires **JDK 17 or newer**. No external libraries or build-tool downloads are needed.
 
